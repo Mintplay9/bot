@@ -1,0 +1,80 @@
+{
+  "1766654206973": {
+    "user_id": 6946146304,
+    "username": "UP1vuQdQ",
+    "first_name": "Im",
+    "product_id": "1",
+    "product_name": "UA天卡",
+    "amount": 1.0,
+    "status": "cancelled",
+    "created_at": "2025-12-25 17:16:46"
+  },
+  "1766654410803": {
+    "user_id": 6946146304,
+    "username": "UP1vuQdQ",
+    "first_name": "Im",
+    "product_id": "1",
+    "product_name": "UA天卡",
+    "amount": 0.8,
+    "status": "delivered",
+    "created_at": "2025-12-25 17:20:10",
+    "card": "LZ84453DE3792EAF40F9E7E550F7B95AF6",
+    "delivered_at": "2025-12-25 17:20:39"
+  },
+  "1766726802134": {
+    "user_id": 6946146304,
+    "username": "UP1vuQdQ",
+    "first_name": "Im",
+    "product_id": "1",
+    "product_name": "UA天卡",
+    "quantity": 10,
+    "unit_price": 0.8,
+    "amount": 8.0,
+    "status": "cancelled",
+    "created_at": "2025-12-26 13:26:42"
+  },
+  "1766732028675": {
+    "user_id": 7488991552,
+    "username": "fenghuajuedai0",
+    "first_name": "沫",
+    "product_id": "1",
+    "product_name": "UA天卡",
+    "quantity": 1,
+    "unit_price": 0.8,
+    "amount": 0.8,
+    "status": "delivered",
+    "created_at": "2025-12-26 14:53:48",
+    "card": [
+      "LZ2FC4409D7C5D0A65007CA068404E73BC"
+    ],
+    "delivered_at": "2025-12-26 14:54:25"
+  },
+  "1766737299958": {
+    "user_id": 6946146304,
+    "username": "UP1vuQdQ",
+    "first_name": "Im",
+    "product_id": "1",
+    "product_name": "UA天卡",
+    "quantity": 10,
+    "unit_price": 0.8,
+    "amount": 8.0,
+    "status": "cancelled",
+    "created_at": "2025-12-26 16:21:39"
+  },
+  "1766748552174": {
+    "user_id": 7661686206,
+    "username": "",
+    "first_name": "阿",
+    "product_id": "1",
+    "product_name": "UA天卡",
+    "quantity": 1,
+    "unit_price": 0.8,
+    "amount": 0.8,
+    "status": "delivered",
+    "created_at": "2025-12-26 19:29:12",
+    "card": [
+      "LZFD52EC1C6B5904375B7AD844B22B0E7E"
+    ],
+    "delivered_at": "2025-12-26 20:11:38"
+  }
+}
